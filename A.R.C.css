@@ -1,0 +1,57 @@
+body {
+	display: flex;
+	background: url(A.R.C.jpg) center center fixed;
+	background-size: cover;
+}
+head {
+	gap: 5px;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #333;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  z-index: 1000;
+  height: 70px;
+}
+
+main {
+  margin-top: 90px;
+}
+
+nav {
+	font-size: 24px;
+    margin-top: 30px;
+}
+nav a {
+	color: black;
+	margin-left: 410px;
+	background-color: transparent;
+}
+nav b {
+	margin-left: 30px;
+}
+h2 {
+	font-size: 23px;
+}
+h3 {
+	font-size: 23px;
+}
+div {
+	font-size: 23px;
+}
+ul {
+	font-size: 20px;
+}
+.section-title {
+	font-size: 23px;
+}
+.rules {
+	margin-left: 30px;
+}
